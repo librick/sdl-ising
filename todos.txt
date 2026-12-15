@@ -1,0 +1,2 @@
+check mean field result
+critical exponents, correlation length
